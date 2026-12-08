@@ -1,0 +1,2 @@
+Hello, World!
+Привіт, Java 2026!
